@@ -1,0 +1,14 @@
+{
+	"name": "quickroot DEV",
+	"id": "com.quickroot.hyprland-initial-dotfiles.dev",
+	"description": "",
+	"version":"0.1",
+	"author": "quickroot",
+	"homepage": "",
+	"dependencies": "",
+	"source": "Projects/hyprland-initial-dotfiles",
+	"subfolder": "dotfiles",
+	"setupscript":"setup.sh",
+	"restore":[],
+	"settings":[]
+}
